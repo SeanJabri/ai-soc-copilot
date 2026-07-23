@@ -17,9 +17,21 @@ An AI-powered security triage tool built for SOC analysts. Paste a raw security 
 
 ## Screenshots
 
-<img width="2463" height="529" alt="image" src="https://github.com/user-attachments/assets/71249eb4-611b-44c3-8d5e-2c49e7cc0064" />
-<img width="1787" height="757" alt="image" src="https://github.com/user-attachments/assets/5417cb66-ddcb-4fc8-9dde-c133e54a7209" />
-<img width="1808" height="800" alt="image" src="https://github.com/user-attachments/assets/8b7a13ae-d6ad-4c07-8ddd-9e70dfe8e7c5" />
+<table><tr><td>
+<img width="1200" alt="Input Screen" src="https://github.com/user-attachments/assets/71249eb4-611b-44c3-8d5e-2c49e7cc0064" />
+</td></tr></table>
+
+<table><tr><td>
+<img width="1200" alt="Extracted IOCs" src="https://github.com/user-attachments/assets/100df811-3716-4c9a-9de7-9aec0c29240e" />
+</td></tr></table>
+
+<table><tr><td>
+<img width="1200" alt="Enrichment Results" src="https://github.com/user-attachments/assets/692bb231-f90d-4389-adf5-c7781d791f47" />
+</td></tr></table>
+
+<table><tr><td>
+<img width="1200" alt="AI Triage Output" src="https://github.com/user-attachments/assets/8b7a13ae-d6ad-4c07-8ddd-9e70dfe8e7c5" />
+</td></tr></table>
 
 <details>
 <summary>📋 Example AI Triage Output (click to expand)</summary> <br>
